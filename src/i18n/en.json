@@ -66,7 +66,8 @@
     "language": "العربية",
     "menu": "Menu",
     "editPage": "Edit page",
-    "manageTable": "Manage"
+    "manageTable": "Manage",
+    "seo": "SEO"
   },
   "pageNames": {
     "layout": "Layout (Header & Footer)",
@@ -295,5 +296,28 @@
     "ask": "Ask a question",
     "certs": "Certificates",
     "directory": "Directory"
+  },
+  "seo": {
+    "title": "Search engine optimization (SEO)",
+    "intro": "The title, description and keywords shown in Google and when someone shares a link to the site. An empty field uses the default text shown in grey. Service, project and article detail pages take their title and description from each item automatically.",
+    "pages": "Pages",
+    "metaTitle": "Page title in Google",
+    "titleHint": "Ideally under 60 characters, most important words first.",
+    "metaDescription": "Description in Google",
+    "descriptionHint": "About 120–160 characters: service + place + a reason to click.",
+    "keywords": "Keywords",
+    "keywordsHint": "Separate with commas.",
+    "preview": "Google result preview",
+    "previewNote": "Approximate; Google may cut the title or description depending on screen width.",
+    "usingDefault": "Default",
+    "useDefault": "Fill with the default text to edit it",
+    "notSavedTitle": "Some fields were not saved",
+    "notSavedText": "The server returned different values for these keys, so the change was not kept:",
+    "ogImage": "Share image (Facebook / WhatsApp)",
+    "ogImageHint": "Ideal size 1200×630 px, JPG or PNG. Shown when someone shares a link to the site.",
+    "ogDefault": "Current default image",
+    "locked": "Fixed by the website",
+    "lockedNote": "Locked fields have no storage on the server yet, so the website uses the text shown in them (from the website code). As soon as the backend adds a key with the same name, the field becomes editable here automatically.",
+    "ogLocked": "The website currently uses the default image shown here (1200×630 with the logo). Uploading a new one opens up once the backend adds the og_image key."
   }
 }

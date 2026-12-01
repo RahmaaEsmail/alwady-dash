@@ -1,6 +1,6 @@
 import {
   Award, BarChart3, Briefcase, FileText, HelpCircle, Home, Info, KeyRound, LayoutDashboard, ListOrdered, Mail,
-  MessageSquare, Newspaper, PanelTop, Phone, Settings, Sparkles, Star, Target, Users, Wrench, type LucideIcon,
+  MessageSquare, Newspaper, PanelTop, Phone, Search, Settings, Sparkles, Star, Target, Users, Wrench, type LucideIcon,
 } from "lucide-react";
 
 export interface NavItem {
@@ -40,6 +40,7 @@ export const NAV: NavGroup[] = [
     titleKey: "nav.settings",
     items: [
       { to: "/settings", icon: Settings, labelKey: "nav.generalSettings" },
+      { to: "/seo", icon: Search, labelKey: "nav.seo" },
       { to: "/password", icon: KeyRound, labelKey: "nav.password" },
     ],
   },

@@ -8,6 +8,7 @@ import Login from "./pages/Login";
 import Messages from "./pages/Messages";
 import Newsletter from "./pages/Newsletter";
 import PageEditor from "./pages/PageEditor";
+import Seo from "./pages/Seo";
 import Settings from "./pages/Settings";
 
 export const router = createBrowserRouter([
@@ -26,6 +27,7 @@ export const router = createBrowserRouter([
       { path: "messages", element: <Messages /> },
       { path: "newsletter", element: <Newsletter /> },
       { path: "settings", element: <Settings /> },
+      { path: "seo", element: <Seo /> },
       { path: "password", element: <ChangePassword /> },
     ],
   },

@@ -59,3 +59,14 @@ src/
 - Sections get friendly names from `sections.*` in the same files.
 - Only changed values are sent when saving. Multipart is used only when a new file is chosen (or a gallery field changed); otherwise JSON.
 - Ctrl/Cmd+S saves the open page, form or settings.
+
+## SEO page (`/seo`)
+
+Edits the website's SEO through the general settings endpoints (`settings` / `settings_update`):
+
+- Home: `meta_title`, `meta_description`, `meta_keywords`
+- Other pages: `seo_<page>_title`, `seo_<page>_description`, `seo_<page>_keywords` for `about, services, projects, blog, faq, contact, privacy, terms`
+- Share image: `og_image` (1200×630)
+
+Empty field = the website uses its built-in default (shown as the placeholder; defaults live in `src/lib/seoDefaults.ts`, mirrored from the website's `lib/seo.js`).
+Only keys the settings API returns are editable (today `meta_title` / `meta_description`). The others are shown **locked** with the text the website really uses, so nothing is saved into the void; they unlock by themselves once the backend adds the key. After saving, the page reads the settings back and lists any key the server did not keep. The SEO keys are hidden from the General Settings page.

@@ -7,7 +7,7 @@ import { SaveBar } from "../components/SaveBar";
 import { SettingsCards } from "../components/SettingsCards";
 import { ListSkeleton } from "../components/ui";
 import { UnsavedGuard } from "../components/UnsavedGuard";
-import { isEqual } from "../lib/utils";
+import { isEqual, settingGroup } from "../lib/utils";
 
 function Form({ defs, values }: { defs: SettingDef[]; values: Record<string, any> }) {
   const save = useSaveSettings();
@@ -33,5 +33,7 @@ export default function Settings() {
   const tables = useTables();
   const settings = useSettings();
   if (tables.isLoading || settings.isLoading || !tables.data || !settings.data) return <ListSkeleton rows={4} />;
-  return <Form key={settings.dataUpdatedAt} defs={tables.data.settings} values={settings.data} />;
+  // SEO fields (meta_*, seo_*, og_image) are edited on their own page: /seo
+  const defs = tables.data.settings.filter((d) => settingGroup(d.key) !== "seo" && d.key !== "og_image");
+  return <Form key={settings.dataUpdatedAt} defs={defs} values={settings.data} />;
 }
